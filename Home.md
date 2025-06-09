@@ -4,9 +4,9 @@ Travally is a smart, AI-powered travel assistant built to promote tourism in Bih
 
 Key features include:
 
-YuktiBot – a multilingual AI chatbot for 24/7 travel guidance.
+YuktiBot – an AI chatbot for 24/7 travel guidance.
 
-Travel Buddy system to connect like-minded travelers.
+YatraMitra system to connect like-minded travelers.
 
 Custom Itinerary Planner for smooth trip organization.
 
